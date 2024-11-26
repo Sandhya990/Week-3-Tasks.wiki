@@ -1,6 +1,9 @@
-Task 4: HMI Skin Customization System
-Objective: Implement a system to manage different themes or skins for an HMI display.
-Requirements:
+**# Task 4: HMI Skin Customization System**
+
+**Objective: Implement a system to manage different themes or skins for an HMI display.**
+
+**Requirements:**
+
 1.Create a Theme class:
 Attributes: backgroundColor, fontColor, fontSize, and iconStyle.
 Implement methods to apply and display the theme.
