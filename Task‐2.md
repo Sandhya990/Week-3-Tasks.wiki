@@ -1,6 +1,6 @@
-Task 2: Simulate an Instrument Cluster Data Display
+# Task 2: Simulate an Instrument Cluster Data Display
 Objective: Create a simplified data display system to simulate speed, fuel level, and engine temperature.
-Requirements:
+**Requirements:**
 1.Implement a class-based design:
 Create a VehicleData class to store parameters like speed, fuel level, and engine temperature.
 Create a Display class to show these parameters on the console.
